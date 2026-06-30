@@ -1,0 +1,47 @@
+/* Dashboard Pages */
+.container[data-page="driver-dashboard"],
+.container[data-page="mechanic-dashboard"],
+.container[data-page="owner-dashboard"],
+.container[data-page="admin-dashboard"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Dashboard+Background');
+}
+
+.user-module-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.user-sidebar {
+  width: 250px;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.user-sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.user-sidebar button:hover {
+  background-color: #1abc9c;
+}
+
+.user-content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #ecf0f1;
+  overflow-y: auto;
+  color: black;
+}

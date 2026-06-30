@@ -1,0 +1,28 @@
+@media (max-width: 768px) {
+    .auth-container {
+      margin: 1rem;
+      padding: 1.5rem;
+    }
+    
+    .dashboard-layout {
+      grid-template-columns: 1fr;
+    }
+    
+    .sidebar {
+      display: none; /* Or implement mobile menu */
+    }
+    
+    .admin-stats {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .admin-stats {
+      grid-template-columns: 1fr;
+    }
+    
+    .auth-title {
+      font-size: 1.5rem;
+    }
+  }

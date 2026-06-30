@@ -1,0 +1,168 @@
+/* User Module Pages */
+.user-module-container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    
+}
+
+.user-sidebar {
+    width: 250px;
+    background-color:  #0056b3;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.user-sidebar button {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.user-sidebar button:hover {
+    background-color: rgb(187, 200, 213);
+}
+
+.user-content-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column; /* Ensures all fields are placed vertically */
+    align-items: center; /* Centers items horizontally */
+    justify-content: center; /* Centers items vertically */
+    padding: 20px;
+    background-color: rgb(229, 224, 224);
+    overflow-y: auto;
+    
+    color: black; /* Ensure text color is black */
+    font-weight: bold; /* Make text bold */
+}
+
+.user-content-area h2,
+.user-content-area p,
+.user-content-area input,
+.user-content-area button {
+    width: 50%; /* Ensures elements take full width */
+    max-width: 4000px; /* Prevents elements from stretching too much */
+    text-align: center;
+    margin-bottom: 15px; /* Adds spacing between elements */
+}
+
+.user-content-area h2 {
+    color: black; /* Ensure headings are black */
+    font-weight: bold; /* Make headings bold */
+}
+
+.user-content-area p {
+    color: black; /* Ensure paragraphs are black */
+    font-weight: bold; /* Make paragraphs bold */
+}
+
+.user-content-area input {
+    padding: 15px;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: black;
+}
+
+.user-content-area button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color:  #0056b3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.user-content-area button:hover {
+    background-color:#0056b3;
+}
+.user-content-area table {
+    width: 100%; /* Makes the table take full width */
+    max-width: 800px; /* Prevents it from stretching too much */
+    border-collapse: collapse; /* Removes gaps between borders */
+    margin-top: 20px;
+}
+
+.user-content-area th, 
+.user-content-area td {
+    padding: 15px 20px; /* Increases padding for better spacing */
+    border: 2px solid black; /* Adds a visible border */
+    text-align: center;
+    font-size: 16px;
+    width: auto; /* Ensures columns adjust automatically */
+}
+
+.user-content-area th {
+    background-color: rgb(113, 101, 160); /* Adds background color to headers */
+    color: white;
+    font-weight: bold;
+}
+
+.user-content-area tr:nth-child(even) {
+    background-color: #dcd6f7; /* Alternating row colors */
+}
+
+.user-content-area tr:hover {
+    background-color: #b8a9f7; /* Highlight row on hover */
+    transition: background-color 0.3s ease;
+}
+/* Table Styling */
+.user-table-container {
+    width: 100%;
+    max-width: 800px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+/* Search Input */
+.user-search-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+/* Table */
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.user-table th, .user-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.user-table th {
+    background-color: rgb(113, 101, 160);
+    color: white;
+}
+
+.user-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.user-table tr:hover {
+    background-color: #ddd;
+}
+
+/* Scrollbar for mobile */
+.user-table-container {
+    overflow-x: auto;
+}

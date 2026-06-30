@@ -1,0 +1,43 @@
+/* Login Pages */
+.container[data-page="login"] {
+    background-image: url('/assets/logreg.webp');
+    color: black;
+  }
+  
+  .container[data-page="login"] h1,
+  .container[data-page="login"] h2,
+  .container[data-page="login"] h3,
+  .container[data-page="login"] h4,
+  .container[data-page="login"] h5,
+  .container[data-page="login"] h6,
+  .container[data-page="login"] label,
+  .container[data-page="login"] p {
+    color: black;
+    font-weight: bold;
+  }
+  
+  .container[data-page="login"] input::placeholder {
+    font-weight: bold;
+  }
+  
+  /* Registration Pages */
+  .container[data-page="registration"] {
+    background-image: url('/assets/logreg.webp');
+    color: black;
+  }
+  
+  .container[data-page="registration"] h1,
+  .container[data-page="registration"] h2,
+  .container[data-page="registration"] h3,
+  .container[data-page="registration"] h4,
+  .container[data-page="registration"] h5,
+  .container[data-page="registration"] h6,
+  .container[data-page="registration"] label,
+  .container[data-page="registration"] p {
+    color: black;
+    font-weight: bold;
+  }
+  
+  .container[data-page="registration"] input::placeholder {
+    font-weight: bold;
+  }

@@ -1,0 +1,568 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  font-family: 'Arial', sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  padding: 20px;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+input, select {
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  max-width: 300px;
+}
+
+/* Home Page */
+.container[data-page="home"] {
+  background-image: url('/assets/car.jpg');
+}
+
+/* Modules Page */
+.container[data-page="modules"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Modules+Background');
+}
+
+.module-button {
+  width: 150px;
+  height: 150px;
+  margin: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 123, 255, 0.8);
+  border-radius: 10px;
+  font-size: 18px;
+  text-align: center;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.module-button:hover {
+  transform: scale(1.1);
+  background-color: rgba(0, 86, 179, 0.8);
+}
+
+/* Login Pages */
+.container[data-page="login"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Login+Background');
+}
+
+/* Registration Pages */
+.container[data-page="registration"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Registration+Background');
+}
+
+/* User Details Page */
+.container[data-page="user-details"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=User+Details+Background');
+}
+
+/* Vehicle Selection Page */
+.container[data-page="vehicle-selection"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Vehicle+Selection+Background');
+}
+
+.vehicle-button {
+  width: 200px;
+  height: 200px;
+  margin: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 123, 255, 0.8);
+  border-radius: 10px;
+  font-size: 18px;
+  text-align: center;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.vehicle-button:hover {
+  transform: scale(1.1);
+  background-color: rgba(0, 86, 179, 0.8);
+}
+
+/* Payment Page */
+.container[data-page="payment"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Payment+Background');
+}
+
+/* Payment Success Page */
+.container[data-page="payment-success"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Payment+Success+Background');
+}
+
+/* Final Page */
+.container[data-page="final"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Final+Page+Background');
+}
+
+/* Logout Page */
+.container[data-page="logout"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Logout+Background');
+}
+
+/* Driver Dashboard */
+.container[data-page="driver-dashboard"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Driver+Dashboard+Background');
+}
+
+/* Mechanic Dashboard */
+.container[data-page="mechanic-dashboard"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Mechanic+Dashboard+Background');
+}
+
+/* Owner Dashboard */
+.container[data-page="owner-dashboard"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Owner+Dashboard+Background');
+}
+
+/* Admin Dashboard */
+.container[data-page="admin-dashboard"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Admin+Dashboard+Background');
+}
+
+/* Search Bar */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 300px;
+  margin-right: 10px;
+}
+
+.search-button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-button:hover {
+  background-color: #0056b3;
+}
+
+/* Search Results */
+.search-results {
+  margin-top: 20px;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+  color: black;
+}
+
+.search-results ul {
+  list-style-type: none;
+}
+
+.search-results li {
+  margin: 10px 0;
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: black;
+}
+
+table th, table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Graph Styles */
+.recharts-wrapper {
+  margin: 20px auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .module-button, .vehicle-button {
+    width: 120px;
+    height: 120px;
+    font-size: 16px;
+  }
+
+  .search-input {
+    width: 200px;
+  }
+}
+/* Modules Page */
+.container[data-page="modules"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Modules+Background');
+}
+
+.module-container {
+  display: flex;
+  flex-direction: row; /* Align modules horizontally */
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* Wrap modules if they overflow */
+  gap: 20px; /* Space between modules */
+  margin-top: 20px;
+}
+
+.module-button {
+  width: 150px; /* Fixed width for square boxes */
+  height: 150px; /* Fixed height for square boxes */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 123, 255, 0.8); /* Semi-transparent blue background */
+  border-radius: 10px;
+  font-size: 18px;
+  text-align: center;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.module-button:hover {
+  transform: scale(1.1); /* Enlarge button on hover */
+  background-color: rgba(0, 86, 179, 0.8); /* Darker blue on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .module-button {
+    width: 120px; /* Smaller buttons for mobile */
+    height: 120px;
+    font-size: 16px;
+  }
+
+  .module-container {
+    flex-direction: column; /* Stack buttons vertically on mobile */
+  }
+}
+/* Split-Screen Layout for User Module */
+.user-module-container {
+  display: flex;
+  height: 100vh; /* Full screen height */
+  width: 100%;
+}
+
+/* Left Sidebar for Buttons */
+.user-sidebar {
+  width: 250px; /* Fixed width for the sidebar */
+  background-color: #2c3e50; /* Dark background for the sidebar */
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.user-sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #34495e; /* Button background color */
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.user-sidebar button:hover {
+  background-color: #1abc9c; /* Hover color for buttons */
+}
+
+/* Right Content Area */
+/* Right Content Area */
+.user-content-area {
+  flex: 1; /* Takes up the remaining space */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center horizontally */
+  justify-content: center; /* Center vertically */
+  padding: 20px;
+  background-color: #ecf0f1; /* Light background for the content area */
+  overflow-y: auto; /* Enable scrolling if content overflows */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .user-sidebar {
+    width: 200px; /* Reduce sidebar width on smaller screens */
+  }
+
+  .user-sidebar button {
+    font-size: 14px; /* Smaller font size for buttons */
+  }
+}
+/* Vehicle Buttons */
+.vehicle-button {
+  width: 200px; /* Fixed width for rectangular buttons */
+  height: 60px; /* Fixed height for rectangular buttons */
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff; /* Blue background for buttons */
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.vehicle-button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+.user-module-container {
+  display: flex;
+  height: 100vh;
+}
+
+.user-sidebar {
+  width: 200px;
+  background-color: #f4f4f4;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.user-content-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.search-button {
+  padding: 10px;
+  margin-left: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-results {
+  margin-top: 20px;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.dashboard-button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dashboard-button:hover {
+  background-color: #0056b3;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+/* Right Content Area */
+.user-content-area {
+  flex: 1; /* Takes up the remaining space */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center horizontally */
+  justify-content: center; /* Center vertically */
+  padding: 20px;
+  background-color: #ecf0f1; /* Light background for the content area */
+  overflow-y: auto; /* Enable scrolling if content overflows */
+  color: black; /* Set font color to black */
+}
+
+/* Make headings bold and black */
+.user-content-area h1,
+.user-content-area h2,
+.user-content-area h3,
+.user-content-area h4,
+.user-content-area h5,
+.user-content-area h6 {
+  color: black; /* Ensure headings are black */
+  font-weight: bold; /* Make headings bold */
+}
+
+/* Make form labels bold and black */
+.user-content-area label {
+  color: black; /* Ensure labels are black */
+  font-weight: bold; /* Make labels bold */
+}
+
+/* Make table headers bold and black */
+.user-content-area th {
+  color: black; /* Ensure table headers are black */
+  font-weight: bold; /* Make table headers bold */
+}
+
+/* Make buttons bold */
+.user-content-area button {
+  font-weight: bold; /* Make buttons bold */
+}
+
+/* Make input placeholders bold */
+.user-content-area input::placeholder {
+  font-weight: bold; /* Make placeholders bold */
+}
+/* Login Pages */
+.container[data-page="login"] {
+  background-image: url('/assets/bg.jpeg');
+  color: black; /* Set font color to black */
+}
+
+.container[data-page="login"] h1,
+.container[data-page="login"] h2,
+.container[data-page="login"] h3,
+.container[data-page="login"] h4,
+.container[data-page="login"] h5,
+.container[data-page="login"] h6,
+.container[data-page="login"] label,
+.container[data-page="login"] p {
+  color: black; /* Ensure text is black */
+  font-weight: bold; /* Make text bold */
+}
+
+.container[data-page="login"] input::placeholder {
+  font-weight: bold; /* Make placeholders bold */
+}
+
+/* Registration Pages */
+.container[data-page="registration"] {
+  background-image: url('https://via.placeholder.com/1920x1080?text=Registration+Background');
+  color: black; /* Set font color to black */
+}
+
+.container[data-page="registration"] h1,
+.container[data-page="registration"] h2,
+.container[data-page="registration"] h3,
+.container[data-page="registration"] h4,
+.container[data-page="registration"] h5,
+.container[data-page="registration"] h6,
+.container[data-page="registration"] label,
+.container[data-page="registration"] p {
+  color: black; /* Ensure text is black */
+  font-weight: bold; /* Make text bold */
+}
+
+.container[data-page="registration"] input::placeholder {
+  font-weight: bold; /* Make placeholders bold */
+}
